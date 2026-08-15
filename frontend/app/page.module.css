@@ -1,0 +1,121 @@
+/* --- CONTENEDOR PRINCIPAL --- */
+    .container {
+      max-width: 1100px;
+      margin: 1.5rem auto;
+      padding: 0 1rem;
+      width: 100%;
+    }
+
+    /* Título principal */
+    .headerTitle {
+      text-align: center;
+      margin-bottom: 1.2rem;
+      font-size: 1.4rem;
+      color: var(--secondary-color);
+    }
+
+    /* Barra de Búsqueda */
+    .searchBar {
+      display: flex;
+      background: var(--card-bg);
+      border: 2px solid var(--border-color);
+      border-radius: 25px;
+      overflow: hidden;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    .searchBtn {
+      background: var(--primary-color);
+      border: none;
+      padding: 0.8rem 1.2rem;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .searchInput {
+      border: none;
+      padding: 0.8rem 1rem;
+      width: 100%;
+      outline: none;
+      font-size: 1rem;
+    }
+
+    /* --- LAYOUT INFERIOR (SIDEBAR Y CONTENIDO) --- */
+    .contentLayout {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 1.5rem;
+    }
+
+    /* Panel Izquierdo (Menú / Filtros) */
+    .sidebar {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+
+    .sidebarItem {
+      padding: 0.8rem;
+      background: #f8f9fa;
+      border-radius: 8px;
+      border-left: 4px solid var(--primary-color);
+    }
+
+    /* Panel Derecho (Contenido) */
+    .mainContent {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    /* Fila superior del contenido (Imagen/Perfil + Detalle) */
+    .topCardsRow {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 1.2rem;
+    }
+
+    .imageCard {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #fff9e6;
+    }
+
+    .imageCard img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .bannerCard {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    /* Fila inferior del contenido (Ancho completo) */
+    .bottomCard {
+      min-height: 120px;
+    }
+
+    /* Responsivo para pantallas pequeñas */
+    @media (max-width: 768px) {
+      .contentLayout {
+        grid-template-columns: 1fr;
+      }
+      .topCardsRow {
+        grid-template-columns: 1fr;
+      }
+    }

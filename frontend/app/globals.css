@@ -1,0 +1,72 @@
+:root {
+      --bg-color: #f4f6f9;
+      --card-bg: #ffffff;
+      --border-color: #dcdfe6;
+      --primary-color: #ffcb05;
+      --secondary-color: #3b4cca;
+      --text-color: #2c3e50;
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* --- BARRA DE NAVEGACIÓN SUPERIOR --- */
+    .navbar {
+      background-color: var(--secondary-color);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.8rem 1.5rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 1.2rem;
+      background: var(--primary-color);
+      color: var(--secondary-color);
+      padding: 0.3rem 0.8rem;
+      border-radius: var(--radius);
+    }
+
+    .plus-btn {
+      font-size: 1rem;
+      cursor: pointer;
+      line-height: 1;
+    }
+
+    .nav-link {
+      opacity: 0.9;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .user-pill {
+      background: rgba(255, 255, 255, 0.2);
+      padding: 0.4rem 1rem;
+      border-radius: 20px;
+    }
